@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/xUnitTestApplication/.vs/xUnitTestApplication.slnx/FileContentIndex
+/xUnitTestApplication/.vs/xUnitTestApplication.slnx/DesignTimeBuild
+/xUnitTestApplication/.vs/xUnitTestApplication.slnx/v18/TestStore/0
+/xUnitTestApplication/.vs/xUnitTestApplication.slnx/v18
+/xUnitTestApplication/Calculations/bin/Debug/net10.0
+/xUnitTestApplication/Calculations/obj
+/xUnitTestApplication/Calculations.Test/bin/Debug/net10.0
+/xUnitTestApplication/Calculations.Test/obj
