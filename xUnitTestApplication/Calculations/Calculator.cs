@@ -11,5 +11,11 @@ namespace Calculations
             return num_1 + num_2;
         }
 
+        public decimal sumDecimalNumber(decimal num_1,decimal num_2)
+        {
+            var sum = num_1 + num_2;
+            return Math.Round(sum, 2);
+        }
+
     }
 }
