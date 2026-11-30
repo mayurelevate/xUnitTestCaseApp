@@ -1,0 +1,45 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Text;
+
+namespace Calculations.Test
+{
+    public class NameTest
+    {
+        [Fact]
+        public void MakeFullName_GivenFirstNameLastName_ReturnsFullName()
+        {
+            var names = new Names();
+            var full_name = names.MakeFullName("Robat", "Alex");
+            Assert.Equal("robat alex", full_name,ignoreCase:true);
+        }
+
+        [Fact]
+        public void MakeFullName_GivenFirstNameLastName_Exists()
+        {
+            var names = new Names();
+            var full_name = names.MakeFullName("Robat", "Alex");
+            Assert.Contains("robat", full_name, StringComparison.InvariantCultureIgnoreCase);
+        }
+
+        [Fact]
+        public  void MakeFullName_BeginsWithFirstName()
+        {
+            var names = new Names();
+            var full_name = names.MakeFullName("Robat","Alex");
+            Assert.StartsWith("robat", full_name, StringComparison.InvariantCultureIgnoreCase);
+        }
+
+
+        [Fact]
+        public void MakeFullName_GivenFirstNameLastName_MatchRegex()
+        {
+            var names = new Names();
+            var full_name = names.MakeFullName("Robat", "Alex");
+            Assert.Matches("[A-Z]{1}[a-z]+ [A-Z]{1}[a-z]+", full_name);
+        }
+
+
+    }
+}

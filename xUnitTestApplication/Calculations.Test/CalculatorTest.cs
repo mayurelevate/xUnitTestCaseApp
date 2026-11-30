@@ -24,6 +24,7 @@ namespace Calculations.Test
             Calculator obj = new Calculator();
 
             //Act
+            // m indicates or denotes that the number is a decimal number.
             var response =  obj.sumDecimalNumber(1.5m, 1.2m);
 
             //Assert

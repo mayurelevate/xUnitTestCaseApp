@@ -4,7 +4,11 @@ using System.Text;
 
 namespace Calculations
 {
-    internal class Names
+    public class Names
     {
+        public string MakeFullName(string firstName,string lastName)
+        {
+            return $"{firstName} {lastName}";
+        }
     }
 }
