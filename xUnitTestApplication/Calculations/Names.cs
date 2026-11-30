@@ -11,4 +11,15 @@ namespace Calculations
             return $"{firstName} {lastName}";
         }
     }
+
+
+    public class NName
+    {
+        public string NickName { get; set; }
+        public string NickNameFullName(string firstName, string lastName)
+        {
+            NickName =  $"{firstName[0]}+{lastName[0]}";
+            return $"{firstName} {lastName}";
+        }
+    }
 }

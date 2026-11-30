@@ -41,5 +41,22 @@ namespace Calculations.Test
         }
 
 
+        [Fact]
+        public void MakeFullName_GivenMethodNotCalled_NickNameMustBeNull()
+        {
+            var names = new NName();
+            Assert.Null(names.NickName);
+
+            var full_name = names.NickNameFullName("Robat", "Alex");
+            Assert.NotNull(names.NickName);
+
+            Assert.True(!String.IsNullOrEmpty(names.NickName));
+            Assert.StartsWith("R", full_name);
+            
+
+
+
+
+        }
     }
 }
