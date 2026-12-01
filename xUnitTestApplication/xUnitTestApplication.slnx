@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Calculations.Test/Calculations.Test.csproj" />
   <Project Path="Calculations/Calculations.csproj" />
+  <Project Path="ProjectAOrderServices/ProjectAOrderServices.csproj" Id="0eb4d015-f772-4864-98f3-dd3a05efe339" />
+  <Project Path="TestProjectA-OrderService/TestProjectA-OrderService.csproj" Id="97fbd9b1-f511-40e7-92b0-21e73ff6b567" />
 </Solution>
